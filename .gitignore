@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit/runtime outputs
+grader_runs/
+output/
+images/
+reports/
+*.log
+
+# Local/private exam files and secrets
+*.pdf
+*.xlsx
+*.xls
+*.xlsm
+*.docx
+gg_app_pwd
+*password*
+*secret*
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

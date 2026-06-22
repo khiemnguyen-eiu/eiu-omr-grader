@@ -1,0 +1,215 @@
+{
+  "template_id": "eiu_omr_100q_v3_inferred_corners_blue",
+  "schema_version": "1.2",
+  "aligned_size": {
+    "width": 1191,
+    "height": 1684
+  },
+  "registration_targets": {
+    "top_left": [
+      45.0,
+      42.0
+    ],
+    "top_right": [
+      1146.0,
+      42.0
+    ],
+    "bottom_right": [
+      1146.0,
+      1642.0
+    ],
+    "bottom_left": [
+      45.0,
+      1642.0
+    ]
+  },
+  "registration_search": {
+    "top_left": {
+      "roi": [
+        0.0,
+        0.0,
+        0.11,
+        0.085
+      ],
+      "expected": [
+        0.04921579,
+        0.02476861
+      ],
+      "mode": "solid",
+      "expected_area": 220,
+      "expected_aspect": 2.85
+    },
+    "top_right": {
+      "roi": [
+        0.9,
+        0.0,
+        1.0,
+        0.075
+      ],
+      "expected": [
+        0.96099916,
+        0.03279018
+      ],
+      "mode": "solid",
+      "expected_area": 220,
+      "expected_aspect": 2.85
+    },
+    "bottom_right": {
+      "roi": [
+        0.89,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "expected": [
+        0.93924181,
+        0.97696774
+      ],
+      "mode": "solid",
+      "expected_area": 220,
+      "expected_aspect": 2.85
+    },
+    "bottom_left": {
+      "roi": [
+        0.0,
+        0.95,
+        0.08,
+        0.995
+      ],
+      "expected": [
+        0.03162608,
+        0.96941805
+      ],
+      "mode": "fragmented",
+      "score_threshold_multiplier": 1.0,
+      "maximum_normalized_distance": 0.03
+    }
+  },
+  "answer_grid": {
+    "roi": [
+      45,
+      530,
+      1145,
+      1635
+    ],
+    "x_clusters": 20,
+    "y_clusters": 25,
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hough": {
+      "dp": 1.2,
+      "min_dist": 18,
+      "param1": 100,
+      "param2": 22,
+      "min_radius": 8,
+      "max_radius": 15
+    }
+  },
+  "identity_grid": {
+    "roi": [
+      840,
+      200,
+      1125,
+      520
+    ],
+    "x_clusters": 7,
+    "y_clusters": 10,
+    "candidate_columns": 4,
+    "exam_columns": 3,
+    "hough": {
+      "dp": 1.2,
+      "min_dist": 18,
+      "param1": 100,
+      "param2": 22,
+      "min_radius": 8,
+      "max_radius": 14
+    }
+  },
+  "classification": {
+    "answer_mark_threshold": 0.27,
+    "identity_mark_threshold": 0.3,
+    "minimum_margin": 0.07,
+    "inner_radius_ratio": 0.67,
+    "blue_ink": {
+      "enabled": true,
+      "hue_min": 85,
+      "hue_max": 145,
+      "min_saturation": 35,
+      "min_value": 20,
+      "min_blue_dominance": 8,
+      "score_gain": 1.3,
+      "saturation_weight": 0.12,
+      "ink_ratio_threshold": 0.08
+    },
+    "multiple_secondary_margin": 0.04,
+    "multiple_secondary_factor": 1.12,
+    "multiple_relative_ratio": 0.72
+  },
+  "alignment": {
+    "mode": "four_point_centered_rectangle",
+    "center_page": true,
+    "correct_rotation": true,
+    "correct_perspective": true
+  },
+  "registration_detection": {
+    "minimum_candidate_score": 0.58,
+    "allow_inference": true,
+    "minimum_detected_corners": 2,
+    "inferred_corner_confidence": 0.58,
+    "geometry_penalty_per_inferred_corner": 0.12,
+    "inferred_corners_require_review": true
+  },
+  "corner_reference_model": {
+    "source": "mean geometry calculated from page_001.png, page_002.png, and page_003.png",
+    "sample_count": 3,
+    "reference_image_size": {
+      "width": 1191,
+      "height": 1684
+    },
+    "normalized_centers": {
+      "top_left": [
+        0.04921579,
+        0.02476861
+      ],
+      "top_right": [
+        0.96099916,
+        0.03279018
+      ],
+      "bottom_right": [
+        0.93924181,
+        0.97696774
+      ],
+      "bottom_left": [
+        0.03162608,
+        0.96941805
+      ]
+    },
+    "normalized_standard_deviation": {
+      "top_left": [
+        0.00023601,
+        0.00138182
+      ],
+      "top_right": [
+        0.00054463,
+        0.00114906
+      ],
+      "bottom_right": [
+        0.00173648,
+        0.00098965
+      ],
+      "bottom_left": [
+        0.0053799,
+        0.00169699
+      ]
+    },
+    "reference_mark_size": [
+      26,
+      9
+    ]
+  }
+}
